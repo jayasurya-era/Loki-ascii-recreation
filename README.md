@@ -95,5 +95,4 @@ python render_clean_reel.py
 
 ## Credits
 
-- **Scene Inspiration:** *Loki* Season 2 (Marvel Studios) — *Holding the Multiverse* (`00:47` – `00:56`)
 - **Tech Stack:** Python, OpenCV, NumPy, Pillow, FFmpeg, HTML5 Canvas
