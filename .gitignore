@@ -1,0 +1,20 @@
+# Video & audio files (excluded from repo)
+*.mp4
+*.webm
+*.mkv
+*.mov
+*.mp3
+*.m4a
+*.wav
+
+# Generated standalone HTML containing base64-embedded video
+index.html
+
+# Temporary files & Python cache
+*.err
+*.log
+*.png
+__pycache__/
+*.py[cod]
+.venv/
+venv/
